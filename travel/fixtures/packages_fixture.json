@@ -1,0 +1,356 @@
+[
+  {
+    "model": "travel.travelpackage",
+    "pk": 1,
+    "fields": {
+      "host": 3,
+      "title": "Backwater Bliss",
+      "description": "Experience the serene backwaters of Kerala in a traditional houseboat.",
+      "location": "Alleppey, Kerala",
+      "price_per_person": "2500.00",
+      "price_per_family": "12000.00",
+      "family_rooms": 5,
+      "couple_rooms": 3,
+      "shared_beds": 10,
+      "available_from": "2025-10-01",
+      "available_to": "2025-12-31",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 2,
+    "fields": {
+      "host": 3,
+      "title": "Hill Station Retreat",
+      "description": "Relax in the cool hills of Munnar with breathtaking views.",
+      "location": "Munnar, Kerala",
+      "price_per_person": "3000.00",
+      "price_per_family": "15000.00",
+      "family_rooms": 4,
+      "couple_rooms": 4,
+      "shared_beds": 8,
+      "available_from": "2025-10-05",
+      "available_to": "2025-12-25",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 3,
+    "fields": {
+      "host": 3,
+      "title": "Ayurvedic Wellness",
+      "description": "Rejuvenate with traditional Kerala Ayurvedic therapies.",
+      "location": "Kottayam, Kerala",
+      "price_per_person": "4000.00",
+      "price_per_family": "18000.00",
+      "family_rooms": 3,
+      "couple_rooms": 3,
+      "shared_beds": 6,
+      "available_from": "2025-11-01",
+      "available_to": "2025-12-31",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 4,
+    "fields": {
+      "host": 3,
+      "title": "Wildlife Safari",
+      "description": "Explore the wildlife sanctuaries and nature trails of Kerala.",
+      "location": "Periyar, Kerala",
+      "price_per_person": "3500.00",
+      "price_per_family": "16000.00",
+      "family_rooms": 4,
+      "couple_rooms": 2,
+      "shared_beds": 8,
+      "available_from": "2025-10-15",
+      "available_to": "2025-12-20",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 5,
+    "fields": {
+      "host": 3,
+      "title": "Cultural Kerala Tour",
+      "description": "Immerse in the rich culture, festivals, and cuisine of Kerala.",
+      "location": "Kochi, Kerala",
+      "price_per_person": "2800.00",
+      "price_per_family": "14000.00",
+      "family_rooms": 5,
+      "couple_rooms": 3,
+      "shared_beds": 10,
+      "available_from": "2025-10-10",
+      "available_to": "2025-12-30",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 6,
+    "fields": {
+      "host": 4,
+      "title": "Rajasthan Desert Camp",
+      "description": "Experience camel safaris and desert nights in Rajasthan.",
+      "location": "Jaisalmer, Rajasthan",
+      "price_per_person": "5000.00",
+      "price_per_family": "22000.00",
+      "family_rooms": 4,
+      "couple_rooms": 4,
+      "shared_beds": 12,
+      "available_from": "2025-11-01",
+      "available_to": "2026-01-15",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 7,
+    "fields": {
+      "host": 4,
+      "title": "Goa Beach Fun",
+      "description": "Relax and party on the sunny beaches of Goa.",
+      "location": "Goa, India",
+      "price_per_person": "4500.00",
+      "price_per_family": "20000.00",
+      "family_rooms": 3,
+      "couple_rooms": 3,
+      "shared_beds": 10,
+      "available_from": "2025-10-20",
+      "available_to": "2025-12-31",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+  {
+    "model": "travel.travelpackage",
+    "pk": 8,
+    "fields": {
+      "host": 4,
+      "title": "Andaman Island Escape",
+      "description": "Explore the pristine beaches and waters of Andaman Islands.",
+      "location": "Port Blair, Andaman",
+      "price_per_person": "8000.00",
+      "price_per_family": "35000.00",
+      "family_rooms": 3,
+      "couple_rooms": 2,
+      "shared_beds": 8,
+      "available_from": "2025-12-01",
+      "available_to": "2026-01-31",
+      "is_premium": true,
+      "created_at": "2025-09-29T10:00:00Z",
+      "updated_at": "2025-09-29T10:00:00Z"
+    }
+  },
+
+  {
+    "model": "travel.activity",
+    "pk": 1,
+    "fields": {
+      "travel_package": 2,
+      "name": "Tea Plantation Tour",
+      "description": "Walk through lush tea plantations and learn about tea processing.",
+      "duration": "3 hours",
+      "difficulty": "easy",
+      "highlights": "Scenic views & tea tasting",
+      "min_participants": 1,
+      "max_participants": 15,
+      "additional_cost": "500.00",
+      "schedule_time": "09:00:00",
+      "group_required": false
+    }
+  },
+  {
+    "model": "travel.activity",
+    "pk": 2,
+    "fields": {
+      "travel_package": 2,
+      "name": "Sunset View Point Hike",
+      "description": "Short hike to the top of the hill for a stunning sunset.",
+      "duration": "2 hours",
+      "difficulty": "moderate",
+      "highlights": "Panoramic sunset views",
+      "min_participants": 1,
+      "max_participants": 20,
+      "additional_cost": "300.00",
+      "schedule_time": "16:30:00",
+      "group_required": false
+    }
+  },
+  {
+    "model": "travel.activity",
+    "pk": 3,
+    "fields": {
+      "travel_package": 2,
+      "name": "Local Market Exploration",
+      "description": "Guided walk through Munnar’s local markets for souvenirs & snacks.",
+      "duration": "1.5 hours",
+      "difficulty": "easy",
+      "highlights": "Handicrafts & local treats",
+      "min_participants": 1,
+      "max_participants": 10,
+      "additional_cost": "200.00",
+      "schedule_time": "11:00:00",
+      "group_required": false
+    }
+  },
+  {
+    "model": "travel.activity",
+    "pk": 4,
+    "fields": {
+      "travel_package": 2,
+      "name": "Camping & Bonfire Night",
+      "description": "Overnight camping with bonfire and traditional music.",
+      "duration": "Full night",
+      "difficulty": "moderate",
+      "highlights": "Bonfire, music, stargazing",
+      "min_participants": 2,
+      "max_participants": 20,
+      "additional_cost": "1000.00",
+      "schedule_time": "19:00:00",
+      "group_required": true
+    }
+  },
+  {
+    "model": "travel.activity",
+    "pk": 5,
+    "fields": {
+      "travel_package": 2,
+      "name": "Photography Walk",
+      "description": "Capture the stunning landscapes and waterfalls with a local guide.",
+      "duration": "2 hours",
+      "difficulty": "easy",
+      "highlights": "Waterfalls & scenic photo spots",
+      "min_participants": 1,
+      "max_participants": 12,
+      "additional_cost": "400.00",
+      "schedule_time": "08:00:00",
+      "group_required": false
+    }
+  },
+
+  {
+    "model": "travel.packagemerchandise",
+    "pk": 1,
+    "fields": {
+      "travel_package": 2,
+      "name": "Traditional Kerala Saree / Mundu",
+      "description": "Authentic Kerala traditional attire.",
+      "price": "1200.00"
+    }
+  },
+  {
+    "model": "travel.packagemerchandise",
+    "pk": 2,
+    "fields": {
+      "travel_package": 2,
+      "name": "Handcrafted Souvenirs",
+      "description": "Locally made souvenirs from Munnar.",
+      "price": "500.00"
+    }
+  },
+  {
+    "model": "travel.packagemerchandise",
+    "pk": 3,
+    "fields": {
+      "travel_package": 2,
+      "name": "Local Tea Pack (250g)",
+      "description": "Freshly packed Munnar tea.",
+      "price": "300.00"
+    }
+  },
+  {
+    "model": "travel.packagemerchandise",
+    "pk": 4,
+    "fields": {
+      "travel_package": 2,
+      "name": "Camping Gear Rental",
+      "description": "All necessary camping equipment provided.",
+      "price": "800.00"
+    }
+  },
+  {
+    "model": "travel.packagemerchandise",
+    "pk": 5,
+    "fields": {
+      "travel_package": 2,
+      "name": "Photography Guide Service",
+      "description": "Expert guide for photography spots.",
+      "price": "600.00"
+    }
+  },
+
+
+  {
+    "model": "travel.availabilityslot",
+    "pk": 1,
+    "fields": {
+      "travel_package": 2,
+      "start_date": "2025-11-01",
+      "end_date": "2025-11-03",
+      "total_seats": 20,
+      "booked_seats": 0
+    }
+  },
+  {
+    "model": "travel.availabilityslot",
+    "pk": 2,
+    "fields": {
+      "travel_package": 2,
+      "start_date": "2025-11-05",
+      "end_date": "2025-11-07",
+      "total_seats": 20,
+      "booked_seats": 0
+    }
+  },
+  {
+    "model": "travel.availabilityslot",
+    "pk": 3,
+    "fields": {
+      "travel_package": 2,
+      "start_date": "2025-11-10",
+      "end_date": "2025-11-12",
+      "total_seats": 20,
+      "booked_seats": 0
+    }
+  },
+  {
+    "model": "travel.availabilityslot",
+    "pk": 4,
+    "fields": {
+      "travel_package": 2,
+      "start_date": "2025-11-15",
+      "end_date": "2025-11-17",
+      "total_seats": 20,
+      "booked_seats": 0
+    }
+  },
+  {
+    "model": "travel.availabilityslot",
+    "pk": 5,
+    "fields": {
+      "travel_package": 2,
+      "start_date": "2025-11-20",
+      "end_date": "2025-11-22",
+      "total_seats": 20,
+      "booked_seats": 0
+    }
+  }
+]
